@@ -1,4 +1,4 @@
-<a href="https://aitongban.cloud/"><img src="assets/banner.webp" width="100%" alt="朱志勇 · 月明Verse：让 AI 落地，从能用到可控。"></a>
+<a href="https://aitongban.cloud/"><img src="assets/banner.webp" width="100%" alt="月明·Moonlitclear：让 AI 落地，从能用到可控。"></a>
 
 <p align="center">
   <a href="#核心作品"><b>核心作品</b></a> ·
@@ -10,7 +10,7 @@
   <a href="mailto:z17362936917@163.com">邮件</a>
 </p>
 
-我是**朱志勇**，网上叫**月明Verse**。AI 全栈与后端工程师（Go / Java / TypeScript / Rust），长期专注 **AI Agent 研发编排、Context / Harness Engineering、MCP / Skill 生态与 Local-First 跨端应用交付**。这里集中记录我的代表作品、开源基础设施与持续的工程实践沉淀。
+月明·Moonlitclear。AI 全栈与后端工程师（Go / Java / TypeScript / Rust），专注 **AI Agent 研发编排、Context / Harness Engineering、MCP / Skill 生态与 Local-First 跨端应用交付**。这里集中记录我的代表作品、开源基础设施与持续的工程实践沉淀。
 
 ## 工程沉淀方向
 
